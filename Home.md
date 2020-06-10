@@ -9,6 +9,7 @@ Then restart Anki. If everything's correct, when installed there will be a new N
 # Usage
 First off, add a new card to your algorithm deck. Change the type to "LL Cube Algorithm 2.1".
 There are four Algorithm fields, one for each AUF, which is based on the orientation of the first Algorithm. The first field must be filled, the others are optional. 
+
 Note: in the following text all fields will be written in this style: _Field_
 
 
