@@ -3,19 +3,19 @@ Here's a quick step by step guide on how to use the Addon.
 
 # Installation
 
-Open Anki, go to Tools -> Add-ons -> Get Add-ons... and copy and past the code found [here](https://ankiweb.net/shared/info/1296750384).
-Then restart Anki. If everything's correct, when installed there will be a new Note Type called "LL Cube Algorithm (2.1)".
+Open Anki, go to Tools -> Add-ons -> Get Add-ons... and copy and paste the code found [here](https://ankiweb.net/shared/info/1296750384).
+Then restart Anki. If everything's correct, when installed, there will be a new Note Type called "LL Cube Algorithm (2.1)".
 
 # Usage
 First off, add a new card to your algorithm deck. Change the type to "LL Cube Algorithm 2.1".
 There are four Algorithm fields, one for each AUF, which is based on the orientation of the first Algorithm. The first field must be filled, the others are optional. 
 
-Note: in the following text all fields will be written in this style: _Field_
+Note: in the following text all fields will be written like this: _Field_
 
 
 ### Setting up algorithms
 
-If you just want to set up one algorithm, just paste it or write it in the _Algorithm_. After that, choose which AUFs you would like to learn recognising and write something (whatever really, a letter is enough) in the respective fields (_U_, _U'_, _U2_). This will generate up to four cards depending on how many you have chosen.
+If you just want to set up one algorithm, just paste it or write it in the _Algorithm_. After that, choose which AUFs you would like to learn recognising and write something (whatever really, a letter is enough) in the respective fields (_U_, _U'_, _U2_). This will generate up to four cards depending on how many are chosen.
 
 ### Different algorithms for other AUFs
 
@@ -37,14 +37,13 @@ To make sure everything works correctly, please delete any whitespace on the end
 
 E.g. "R U R' U R U2 R'" works fine, but "R U R' U R U2 R' " doesn't perform the last R'
 
-M, E and S moves are currently not supported. Soon they will be.
-
+M, E and S moves are currently not supported.
 
 # Customisation
 
 Click "Cards..." to open the editor. In the "Styling" section you can change some graphical values. 
 
-There are the six colours (R, O, W, Y, G, B) which can be changed to your preferred ones. Please note that the colour scheme is the default one (R, W, G are opposite respectively to O, Y, B; G is on the F face, W on U, R on R). They are hexadecimal RGB colours.
+There are the six colours (R, O, W, Y, G, B) which can be changed to your preferred ones. Please note that the colour scheme is the default one (R, W, G are opposite respectively to O, Y, B; G is on the F face, W on U, R on R). The values of the colours are in hexadecimal RGB
 
 "thickness" is the thickness of the black lines of the cube.
 
